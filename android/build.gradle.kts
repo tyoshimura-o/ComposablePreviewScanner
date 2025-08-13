@@ -65,9 +65,9 @@ publishing {
             afterEvaluate {
                 from(components["release"])
             }
-            groupId = "sergio.sastre.composable.preview.scanner"
+            groupId = "io.github.sergio-sastre.ComposablePreviewScanner"
             artifactId = "android"
-            version = "0.6.1"
+            version = "1.0.0"
         }
     }
 }
